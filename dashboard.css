@@ -1,0 +1,81 @@
+
+/* DISCIPLINE AI - Advanced Dashboard */
+
+:root {
+  --bg: #080d19;
+  --panel: #111a2b;
+  --panel-light: #19243a;
+  --text: #f5f7ff;
+  --muted: #9aa8bd;
+  --accent: #6c8cff;
+  --border: #26344d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+h1, h2, h3 {
+  color: var(--text);
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+section, .card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  margin: 12px 0;
+}
+
+.progress-container {
+  background: var(--panel-light);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: var(--accent);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  header {
+    padding: 15px;
+  }
+
+  section, .card {
+    padding: 14px;
+  }
+}
